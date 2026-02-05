@@ -108,24 +108,9 @@ const Navbar = () => {
               </Button>
             </div>
 
-            {/* Mobile Menu Button */}
+           {/* Mobile Menu Button */}
             <motion.button
               className="md:hidden relative z-10 w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-white/10"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              whileTap={{ scale: 0.9 }}
-              aria-label="Toggle menu"
-            >
-              <AnimatePresence mode="wait">
-                {isMobileMenuOpen ? (
-                  <motion.div
-                    key="close"
-                    initial={{ rotate: -90, opacity: 0 }}
-                    animate={{ rotate: 0, opacity: 1 }}
-                    exit={{ rotate: 90, opacity: 0 }}
-                    transition={{ duration: 0.15 }}
-                  >
-            <motion.button
-              className="md:hidden relative z-10 w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-white"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               whileTap={{ scale: 0.9 }}
               aria-label="Toggle menu"
@@ -154,8 +139,8 @@ const Navbar = () => {
                 )}
               </AnimatePresence>
             </motion.button>
-          </nav>
-        </div>
+          </div>
+        </nav>
       </motion.header>
 
       {/* Mobile Menu Overlay */}
